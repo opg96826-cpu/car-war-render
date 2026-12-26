@@ -1,0 +1,544 @@
+{
+  "title": "THE CAR WAR",
+  "voiceover": "voiceover.mp3",
+  "duration": 549.0,
+  "stamp": [
+    "MODENA",
+    "1963"
+  ],
+  "music": {
+    "epic_from": 332.84,
+    "silence": [
+      [
+        73.7,
+        74.42
+      ],
+      [
+        184.9,
+        185.64
+      ],
+      [
+        332.1,
+        332.84
+      ],
+      [
+        445.65,
+        446.36
+      ]
+    ]
+  },
+  "music_db": -16,
+  "shots": [
+    {
+      "type": "desk",
+      "start": 0.0,
+      "prints": [
+        "ferrari_factory_11",
+        "enzo_ferrari_1920",
+        "gt40_1966_miles",
+        "river_rouge_1200",
+        "ferrari_250_gto",
+        "lemans_start"
+      ],
+      "target": "ferrari_factory_11",
+      "year": {
+        "text": "1963",
+        "at": 1.1
+      },
+      "sub": "Modena \u00b7 Italy",
+      "end": 6.5
+    },
+    {
+      "type": "living",
+      "start": 6.5,
+      "in": "cut",
+      "image": "ferrari_factory_11",
+      "label": "Maranello, Italy \u2014 Spring 1963",
+      "label_at": 7.0,
+      "zoom": 1.08,
+      "pan": 26,
+      "dark": 0.06,
+      "end": 16.1
+    },
+    {
+      "type": "postcard",
+      "start": 16.1,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "ferrari_250_gto",
+          "label": "Ferrari 250 GTO"
+        },
+        {
+          "img": "enzo_ferrari_1920",
+          "label": "Enzo Ferrari"
+        }
+      ],
+      "lines": [
+        {
+          "text": "$16M BUYOUT DEAL",
+          "at": 17.6
+        },
+        {
+          "text": "Racing budget clause",
+          "at": 34.8
+        },
+        {
+          "text": "Enzo throws the pen",
+          "at": 47.4
+        }
+      ],
+      "foot": "One clause ended the deal in Modena",
+      "end": 51.98
+    },
+    {
+      "type": "year",
+      "start": 51.98,
+      "in": "cut",
+      "image": "ford_hq",
+      "year": {
+        "text": "1963",
+        "at": 52.8,
+        "side": "left",
+        "info": "Go beat him at Le Mans"
+      },
+      "foot": "Henry Ford II answers the insult in Dearborn",
+      "end": 74.42
+    },
+    {
+      "type": "title",
+      "start": 74.42,
+      "in": "bfly",
+      "title": "THE CAR WAR",
+      "sub": "Ford vs. Ferrari",
+      "at": 74.6,
+      "sub_at": 76.2,
+      "end": 84.1
+    },
+    {
+      "type": "living",
+      "start": 84.1,
+      "in": "cut",
+      "image": "river_rouge_1200",
+      "label": "Dearborn \u2014 River Rouge Complex",
+      "label_at": 84.7,
+      "zoom": 1.09,
+      "pan": -28,
+      "dark": 0.06,
+      "end": 95.76
+    },
+    {
+      "type": "plates",
+      "start": 95.76,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "river_rouge_aerial",
+          "ring_at": 96.66
+        },
+        {
+          "img": "ford_dearborn_aerial",
+          "ring_at": 97.26
+        },
+        {
+          "img": "ford_assembly_line",
+          "ring_at": 97.86
+        }
+      ],
+      "card": {
+        "head": "INDUSTRIAL TITAN",
+        "at": 96.2,
+        "lines": [
+          "Raw iron ore to sedans",
+          "Millions of cars per year",
+          "Young buyers wanted speed"
+        ]
+      },
+      "end": 101.56
+    },
+    {
+      "type": "postcard",
+      "start": 101.56,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "henry_ford_ii_real",
+          "label": "Henry Ford II & team"
+        },
+        {
+          "img": "ford_mustang_1965",
+          "label": "1965 Ford Mustang"
+        }
+      ],
+      "lines": [
+        {
+          "text": "DEARBORN EMPIRE",
+          "at": 102.2
+        },
+        {
+          "text": "Multi-billion giant",
+          "at": 105.6
+        },
+        {
+          "text": "Needs speed & glamour",
+          "at": 118.1
+        }
+      ],
+      "foot": "Three thousand miles from Maranello",
+      "end": 123.92
+    },
+    {
+      "type": "plates",
+      "start": 123.92,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "museo_enzo_31",
+          "ring_at": 124.82
+        },
+        {
+          "img": "ferrari_250_lm",
+          "ring_at": 125.42
+        }
+      ],
+      "card": {
+        "head": "MARANELLO",
+        "at": 124.4,
+        "lines": [
+          "Born 1898: former racer",
+          "Fewer than 600 cars/year",
+          "Built purely to win races"
+        ]
+      },
+      "end": 151.0
+    },
+    {
+      "type": "living",
+      "start": 151.0,
+      "in": "cut",
+      "image": "lemans_start",
+      "label": "24 Hours of Le Mans \u2014 France",
+      "label_at": 151.6,
+      "zoom": 1.09,
+      "pan": 28,
+      "dark": 0.08,
+      "end": 166.92
+    },
+    {
+      "type": "year",
+      "start": 166.92,
+      "in": "cut",
+      "image": "lemans_chicanes",
+      "year": {
+        "text": "1960-65",
+        "at": 169.1,
+        "side": "right",
+        "info": "Six straight Ferrari wins"
+      },
+      "foot": "Over 200 mph down the Mulsanne Straight",
+      "end": 185.64
+    },
+    {
+      "type": "title",
+      "start": 185.64,
+      "in": "bfly",
+      "title": "PROJECT GT40",
+      "sub": "Forty Inches Tall",
+      "at": 185.9,
+      "sub_at": 187.4,
+      "end": 191.56
+    },
+    {
+      "type": "plates",
+      "start": 191.56,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "gt40_1965_a",
+          "ring_at": 192.46
+        },
+        {
+          "img": "gt40_1965_b",
+          "ring_at": 193.06
+        }
+      ],
+      "card": {
+        "head": "1964 DEBUT",
+        "at": 192.0,
+        "lines": [
+          "Built in under one year",
+          "Brakes glowed cherry red",
+          "Every Ford dropped out"
+        ]
+      },
+      "end": 235.58
+    },
+    {
+      "type": "postcard",
+      "start": 235.58,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "shelby_cobra_427",
+          "label": "Shelby Cobra 427"
+        },
+        {
+          "img": "carroll_shelby",
+          "label": "Carroll Shelby"
+        }
+      ],
+      "lines": [
+        {
+          "text": "CALLING SHELBY",
+          "at": 236.2
+        },
+        {
+          "text": "1959 Le Mans winner",
+          "at": 247.9
+        },
+        {
+          "text": "American V8 rebellion",
+          "at": 256.4
+        }
+      ],
+      "foot": "Henry Ford II hands the keys to a Texan",
+      "end": 262.2
+    },
+    {
+      "type": "plates",
+      "start": 262.2,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "shelby_entrance",
+          "ring_at": 263.1
+        },
+        {
+          "img": "shelby_cobra_1965",
+          "ring_at": 263.7
+        },
+        {
+          "img": "shelby_terlingua",
+          "ring_at": 264.3
+        }
+      ],
+      "card": {
+        "head": "SHELBY & MILES",
+        "at": 262.7,
+        "lines": [
+          "7-liter NASCAR V8 inside",
+          "Quick-swap brake rotors",
+          "Tested in California desert"
+        ]
+      },
+      "end": 306.08
+    },
+    {
+      "type": "year",
+      "start": 306.08,
+      "in": "cut",
+      "image": "gt40_goodwood",
+      "year": {
+        "text": "1965",
+        "at": 307.1,
+        "side": "left",
+        "info": "Every Ford retires again"
+      },
+      "foot": "Clutches snapped \u00b7 Ferrari wins six straight",
+      "end": 332.84
+    },
+    {
+      "type": "title",
+      "start": 332.84,
+      "in": "bfly",
+      "title": "JUNE 1966",
+      "sub": "You Better Win",
+      "at": 333.1,
+      "sub_at": 334.6,
+      "end": 336.64
+    },
+    {
+      "type": "plates",
+      "start": 336.64,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "gt40_1966_1",
+          "ring_at": 337.54
+        },
+        {
+          "img": "ferrari_330_p3",
+          "ring_at": 338.14
+        },
+        {
+          "img": "ferrari_330_p4",
+          "ring_at": 338.74
+        }
+      ],
+      "card": {
+        "head": "THE WEAPONS",
+        "at": 337.1,
+        "lines": [
+          "Eight Ford GT40 Mk IIs",
+          "Ferrari 330 P3 response",
+          "55 cars \u00b7 300,000 fans"
+        ]
+      },
+      "end": 365.9
+    },
+    {
+      "type": "postcard",
+      "start": 365.9,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "gt40_1966_sarthe",
+          "label": "GT40 at Le Mans"
+        },
+        {
+          "img": "lorenzo_bandini",
+          "label": "Lorenzo Bandini"
+        }
+      ],
+      "lines": [
+        {
+          "text": "MIDNIGHT RAIN",
+          "at": 366.4
+        },
+        {
+          "text": "7,000 RPM street fight",
+          "at": 381.0
+        },
+        {
+          "text": "Ferraris slide off track",
+          "at": 387.4
+        }
+      ],
+      "foot": "By Sunday afternoon, three Fords lead 1-2-3",
+      "end": 391.92
+    },
+    {
+      "type": "living",
+      "start": 391.92,
+      "in": "cut",
+      "image": "gt40_1966_miles",
+      "label": "Sunday \u2014 Three GT40s Lead the Field",
+      "label_at": 392.5,
+      "zoom": 1.09,
+      "pan": -26,
+      "dark": 0.06,
+      "end": 414.74
+    },
+    {
+      "type": "postcard",
+      "start": 414.74,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "gt40_1966_4",
+          "label": "GT40 side by side"
+        },
+        {
+          "img": "bruce_mclaren",
+          "label": "Bruce McLaren"
+        }
+      ],
+      "lines": [
+        {
+          "text": "THE DEAD HEAT",
+          "at": 415.3
+        },
+        {
+          "text": "Miles slows for photo",
+          "at": 437.6
+        },
+        {
+          "text": "Crosses rain together",
+          "at": 443.1
+        }
+      ],
+      "foot": "The most controversial finish in motorsport",
+      "end": 446.36
+    },
+    {
+      "type": "living",
+      "start": 446.36,
+      "in": "grid",
+      "image": "lemans_race_control",
+      "label": "Official Ruling: Robbed by 20 Feet",
+      "label_at": 447.0,
+      "zoom": 1.09,
+      "pan": 24,
+      "dark": 0.07,
+      "end": 468.36
+    },
+    {
+      "type": "plates",
+      "start": 468.36,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "gt40_1966_6",
+          "ring_at": 469.26
+        },
+        {
+          "img": "gt40_1966_mki",
+          "ring_at": 469.86
+        },
+        {
+          "img": "gt40_mkiv_1967",
+          "ring_at": 470.46
+        }
+      ],
+      "card": {
+        "head": "1966 - 1969",
+        "at": 468.9,
+        "lines": [
+          "Aug 1966: Miles lost testing",
+          "GT40 wins 4 straight",
+          "1966 \u00b7 1967 \u00b7 1968 \u00b7 1969"
+        ]
+      },
+      "end": 493.88
+    },
+    {
+      "type": "year",
+      "start": 493.88,
+      "in": "cut",
+      "image": "ferrari_330_p34",
+      "year": {
+        "text": "1969",
+        "at": 495.5,
+        "side": "right",
+        "info": "Four straight for Ford"
+      },
+      "foot": "Enzo turns Ferrari into an F1 icon",
+      "end": 511.78
+    },
+    {
+      "type": "living",
+      "start": 511.78,
+      "in": "cut",
+      "image": "gt40_mkiv_museum",
+      "label": "Henry Ford's Trophy \u00b7 Enzo's Soul",
+      "label_at": 512.4,
+      "zoom": 1.08,
+      "pan": -24,
+      "dark": 0.07,
+      "end": 536.88
+    },
+    {
+      "type": "endcard",
+      "start": 536.88,
+      "in": "tvoff",
+      "title": "THE CAR WAR",
+      "sub": "Ford vs. Ferrari \u00b7 Dearborn & Maranello",
+      "end": 549.0
+    }
+  ]
+}
